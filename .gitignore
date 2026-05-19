@@ -1,0 +1,36 @@
+# macOS
+.DS_Store
+._*
+
+# Editor and local workspace files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Local logs and temporary files
+*.log
+*.tmp
+*.temp
+.cache/
+
+# Local package artifacts
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# Do not publish local browser/session data if added during testing
+chrome-profile/
+jdbuy-chrome-profile/

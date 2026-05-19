@@ -1,0 +1,4 @@
+interface:
+  display_name: "JD Buy Harness"
+  short_description: "Run visible-browser JD checkout tasks"
+  default_prompt: "Use $jdbuyskill to run a JD visible-browser product monitoring or checkout task."
