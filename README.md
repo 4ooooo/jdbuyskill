@@ -132,8 +132,8 @@ jdbuyskill/
     task-schema.md
     harness-protocol.md
     examples.md
-  scripts/
-    install-codex-skill.mjs
+  bin/
+    jdbuyskill.mjs
   package.json
 ```
 

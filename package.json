@@ -4,16 +4,16 @@
   "description": "Codex skill for visible-browser JD.com product monitoring and checkout harness tasks.",
   "type": "module",
   "bin": {
-    "jdbuyskill": "./scripts/install-codex-skill.mjs"
+    "jdbuyskill": "bin/jdbuyskill.mjs"
   },
   "files": [
     "SKILL.md",
     "agents/",
     "references/",
-    "scripts/install-codex-skill.mjs"
+    "bin/jdbuyskill.mjs"
   ],
   "scripts": {
-    "install-skill": "node scripts/install-codex-skill.mjs install",
+    "install-skill": "node bin/jdbuyskill.mjs install",
     "pack:dry": "npm pack --dry-run"
   },
   "keywords": [
